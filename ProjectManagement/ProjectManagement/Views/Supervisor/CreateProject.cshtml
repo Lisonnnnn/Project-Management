@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewBag.Title = "CreateProject";
+}
+
+<h2>CrateProject</h2>
+<form method="post">
+    <input type="text" placeholder="Title" name="Title" class="form-control" />
+    <input type="date"  name="StartDate" class="form-control" value="@DateTime.Now.ToString("yyyy-MM-dd")" readonly />
+    <input type="date" name="EndDate" class="form-control" />
+    <input type="submit" class="btn btn-primary" value="Create" />
+   
+</form>
+
+

@@ -1,0 +1,85 @@
+﻿
+@{
+    ViewBag.Title = "ViewRequest";
+}
+@model IEnumerable<ProjectManagement.EF.ProjectMember>
+
+@if (TempData["limit"] != null)
+{
+    <p class="alert alert-danger">@TempData["limit"] </p>
+}
+
+@if (TempData["projectlimit"] != null)
+{
+    <p class="alert alert-danger">@TempData["projectlimit"]</p>
+}
+
+
+<h2>ViewRequest</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Member Name</th>
+        <th>Action</th>
+
+
+    </tr>
+    @foreach (var item in Model)
+    {
+        if (item.EnrollmentStatus != 2 && item.EnrollmentStatus != 3)
+        {
+            <tr>
+                <td>@item.User.Username</td>
+
+
+                @if (item.EnrollmentStatus == 6)
+                {
+
+                    <td><a class="btn btn-primary" disabled>Accepted</a></td>
+
+                }
+
+
+                @if (item.EnrollmentStatus == 5)
+                {
+                    <td><a class="btn btn-danger" disabled>Declined</a></td>
+                }
+
+                @if (item.EnrollmentStatus == 4)
+                {
+
+                    <td>
+
+
+
+
+                        <form action="/Supervisor/AcceptByAdmin" method="post" ;>
+
+                            <input type="hidden" name="MId" value="@item.MId" />
+                            <input type="hidden" name="PId" value="@item.PId" />
+                            <input type="submit" class="btn btn-success" value="Accept" />
+
+                        </form>
+
+                        <form action="/Supervisor/DeclineByAdmin" method="post" ;>
+
+                            <input type="hidden" name="MId" value="@item.MId" />
+                            <input type="hidden" name="PId" value="@item.PId" />
+                            <input type="submit" class="btn btn-danger" value="Decline" />
+
+                        </form>
+
+
+                    </td>
+
+                }
+            </tr>
+
+
+
+
+        }
+
+    }
+
+
+</table>

@@ -1,0 +1,34 @@
+﻿
+@{
+    ViewBag.Title = "OngoingProject";
+}
+
+<h2>OngoingProject</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Title</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.StartDate.ToString("yyyy-MM-dd")</td>
+            <td>@item.EndDate.ToString("yyyy-MM-dd")</td>
+            <td>@item.Status.Name</td>
+            
+            <td><a href="/Supervisor/finishProject/@item.Id" class="btn btn-danger">Finish</a></td>
+         
+
+
+        </tr>
+
+
+    }
+
+</table>
+

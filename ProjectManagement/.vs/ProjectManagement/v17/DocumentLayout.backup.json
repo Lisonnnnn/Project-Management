@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\supervisor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\supervisor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\controllers\\supervisorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\controllers\\supervisorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\supervisor\\viewrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\supervisor\\viewrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\supervisor\\createproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\supervisor\\createproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|d:\\university file\\9th semester\\advanced programming with .net\\mid term\\my project\\projectmanagement\\projectmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\supervisor\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\supervisor\\projects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\supervisor\\ongoingproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\supervisor\\ongoingproject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\projectmanagement\\views\\member\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14AE018E-81DA-43FC-8094-23374D58B680}|ProjectManagement\\ProjectManagement.csproj|solutionrelative:projectmanagement\\views\\member\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "ProjectManagement\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:38:52.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Projects.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\Projects.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Supervisor\\Projects.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\Projects.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Supervisor\\Projects.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T10:36:41.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Supervisor\\Details.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\Details.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Supervisor\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T10:36:37.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SupervisorController.cs",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Controllers\\SupervisorController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement\\Controllers\\SupervisorController.cs",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Controllers\\SupervisorController.cs",
+              "RelativeToolTip": "ProjectManagement\\Controllers\\SupervisorController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAowGgAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:25:44.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewRequest.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\ViewRequest.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Supervisor\\ViewRequest.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\ViewRequest.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Supervisor\\ViewRequest.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T10:24:54.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateProject.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\CreateProject.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Supervisor\\CreateProject.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\CreateProject.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Supervisor\\CreateProject.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T05:48:18.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Member\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Member\\Dashboard.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Member\\Dashboard.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Member\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T05:48:15.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OngoingProject.cshtml",
+              "DocumentMoniker": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\OngoingProject.cshtml",
+              "RelativeDocumentMoniker": "ProjectManagement\\Views\\Supervisor\\OngoingProject.cshtml",
+              "ToolTip": "D:\\University File\\9th semester\\ADVANCED PROGRAMMING WITH .NET\\Mid Term\\My Project\\ProjectManagement\\ProjectManagement\\Views\\Supervisor\\OngoingProject.cshtml",
+              "RelativeToolTip": "ProjectManagement\\Views\\Supervisor\\OngoingProject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T05:48:06.401Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

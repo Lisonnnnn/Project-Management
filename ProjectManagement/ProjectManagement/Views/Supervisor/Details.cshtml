@@ -1,0 +1,55 @@
+﻿
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+@model IEnumerable<ProjectManagement.EF.Project>
+
+
+@if (TempData["membererror"] != null)
+            {
+                <p class="alert alert-danger">@TempData["membererror"]</p>
+            }
+<table class="table table-bordered">
+            <tr>
+                <th>Title</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th>Status</th>
+                <th>Total Member</th>
+                <th>Action</th>
+            </tr>
+    
+            @foreach (var item in Model)
+            {
+                var totalCount = (from pm in item.ProjectMembers
+                                  where pm.EnrollmentStatus == 6
+                                  select pm).Count();
+
+
+                <tr>
+                    <td>@item.Title</td>
+                    <td>@item.StartDate.ToString("yyyy-MM-dd")</td>
+                    <td>@item.EndDate.ToString("yyyy-MM-dd")</td>
+                    <td>@item.Status.Name</td>
+                    <td>@totalCount</td>
+
+
+                    <td><a href="/Supervisor/ViewRequest/@item.Id" class="btn btn-info">View Request</a></td>
+                    <td><a href="/Supervisor/StartProject/@item.Id" class="btn btn-warning">Start Project</a></td>
+
+
+
+
+                </tr>
+
+
+            }
+
+        </table>
+
+
+
+
+

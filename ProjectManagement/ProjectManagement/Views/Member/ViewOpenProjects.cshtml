@@ -1,0 +1,57 @@
+﻿
+@{
+    ViewBag.Title = "ViewOpenProjects";
+}
+@model ProjectManagement.Models.ProjectViewModel
+<h2>ViewOpenProjects</h2>
+@if (TempData["error"] != null)
+            {
+                <p class="alert alert-danger">@TempData["error"]</p>
+            }
+<table class="table table-bordered">
+    <tr>
+        <th>Project Title</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var item in Model.openProjects)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.StartDate.ToString("yyyy-MM-dd")</td>
+            <td>@item.EndDate.ToString("yyyy-MM-dd")</td>
+            <td>
+
+                @{
+                    var enrollment = (from pm in Model.userEnrollments
+                                      where pm.PId == item.Id
+                                      select pm).FirstOrDefault();
+                }
+                @if (enrollment == null && Model.ProjectCount < 6)
+                {
+                    <a href="/Member/JoinProject/@item.Id" class="btn btn-success">Join</a>
+                }
+                else if (enrollment != null && enrollment.EnrollmentStatus == 4)
+                {
+                    <button class="btn btn-warning" disabled>Pending</button>
+                }
+                else if (enrollment != null && enrollment.EnrollmentStatus == 5)
+                {
+                    <button class="btn btn-danger" disabled>Declined</button>
+                }
+
+                
+
+                else
+                {
+                    <button class="btn btn-primary" disabled>Accepted</button>
+                }
+
+            </td>
+        </tr>
+                    }
+
+
+</table>
+
